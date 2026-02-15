@@ -1,0 +1,20 @@
+# Default configuration for Basic Message Conversation workflow
+#
+# Override any setting via command-line arguments or environment variables.
+
+client:
+  # API key is read from ANTHROPIC_API_KEY env var by default.
+  # Uncomment to set explicitly (not recommended for production):
+  # api_key: "sk-ant-..."
+  max_retries: 2
+  timeout: 600  # seconds
+
+model: "claude-sonnet-4-20250514"
+max_tokens: 1024
+
+# Optional parameters (uncomment to use):
+# system_prompt: "You are a helpful assistant."
+# temperature: 1.0
+# top_p: null
+# top_k: null
+# stop_sequences: []
